@@ -1,1 +1,1 @@
-This is for the kingdom of Derelicht.
+Everyone in Derelicht practice magic. This is the most intellectual country in Elyssia, and everyone here is extremely intelligent. You must convince the head wizard to fight with you.
