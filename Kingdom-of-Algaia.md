@@ -1,1 +1,1 @@
-This is for the kingdom of Algaia.
+Algaia is the most powerful country in Elyssia. Thousands of years ago during a great war, Algaia came out victorious and therefore rules the lands of Elyssia. However, the player will take over and become the new King of Elyssia. If the player is good, then their intention of taking over Algaia will be because the current king is a tyrant, whereas if the player is evil, he will just want to take over because he is selfish.
