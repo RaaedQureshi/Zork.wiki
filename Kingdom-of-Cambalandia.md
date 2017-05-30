@@ -1,1 +1,1 @@
-This is for the Kingdom of Cambalandia.
+Everyone in Cambelandia is bald. The player must speak to the ruler and gain his trust as the true hero so that he will help fight Algaia.
